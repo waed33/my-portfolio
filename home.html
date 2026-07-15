@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-white">
+
+    <!-- 1. شريط التنقل (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"> 👤My Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#"> 🌐Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">💡About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills"> ⚡Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects"> 📁Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact"> 📧Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. القسم الرئيسي (Hero Section) -->
+    <header class="hero-section d-flex align-items-center min-vh-100">
+    <div class="container">
+        <div class="row align-items-center mb-5 animate__animated animate__fadeIn">
+            <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+                <h1 class="display-3 fw-bold text-white">Hello, I'm <span style="color: #4f8cff;">Waed</span></h1>
+                <p class="lead text-info">Computer Science Student</p>
+                <p class="my-4 text-light-gray" style="max-width: 500px;">I enjoy creating responsive and modern websites using HTML, CSS, Bootstrap, JavaScript, and React.</p>
+                <div class="mt-4">
+                    <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4 me-2">View Projects</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg rounded-pill px-4">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 text-center" style="margin-top: 60px;">
+                <div class="profile-circle-wrapper mx-auto">
+                    <img src="pic.png" alt="Waed" class="profile-circle-img img-fluid">
+                </div>
+            </div>
+        </div>
+<div class="row mt-5 justify-content-center">
+    <div class="col-md-8 text-center">
+       <!-- قمنا بإزالة text-secondary لكي يعمل الستايل الخاص بك -->
+<h5 class="mb-3 custom-connect-title">Connect with me</h5>
+        <div class="social-container d-flex justify-content-center gap-4">
+            <a href="https://github.com/your-username" target="_blank" class="social-link"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com/in/your-profile" target="_blank" class="social-link"><i class="bi bi-linkedin"></i></a>
+            <a href="https://instagram.com/your-profile" target="_blank" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="mailto:your-email@example.com" class="social-link"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+    </div>
+</div>
+       
+    </div>
+</header>
+
+    <!-- الخط الفاصل -->
+    <div class="container my-5">
+        <hr style="border: 0; height: 2px; background: linear-gradient(to right, transparent, #4f8cff, transparent); opacity: 0.5;">
+    </div>
+
+</body>
+    <!-- 3. قسم المكدس التكنولوجي (Tech Stack) -->
+    
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- About Section -->
+
+
+<section id="about" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold text-primary">Get To Know Me</h2>
+
+        <!-- القسم الأول: Who Am I -->
+        <div class="clinic-style-card">
+            <div class="header-container">
+                <i class="bi bi-person-circle fs-3"></i>
+                <h4 class="m-0">Who Am I</h4>
+            </div>
+            <div class="body-container">
+                <p class="m-0 text-muted">I am a Computer Science student who enjoys learning new technologies and creating responsive websites.</p>
+            </div>
+        </div>
+
+        <!-- القسم الثاني: Education -->
+        <div class="clinic-style-card">
+            <div class="header-container">
+                <i class="bi bi-mortarboard-fill fs-3"></i>
+                <h4 class="m-0">Education</h4>
+            </div>
+            <div class="body-container">
+                <p class="m-0 text-muted">I am currently studying Computer Science, where I have gained knowledge in programming, databases, and web development.</p>
+            </div>
+        </div>
+
+        <!-- القسم الثالث: Career Goal -->
+        <div class="clinic-style-card">
+            <div class="header-container">
+                <i class="bi bi-bullseye fs-3"></i>
+                <h4 class="m-0">Career Goal</h4>
+            </div>
+            <div class="body-container">
+                <p class="m-0 text-muted">My goal is to become a skilled software engineer and develop applications that make a positive impact.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Skills Section -->
+<section id="skills" class="skills-section py-5  " >
+    <div class="container">
+        <h2 class="text-center mb-3  bg-dark text-white fw-bold">My <span style="color: #8a2be2;">Skills</span></h2>
+        <p class="text-center mb-5 " style="color: #f7f7f7;">
+            Here are some of the programming languages and technologies I have learned throughout my Computer Science studies and personal projects.
+        </p>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">HTML</h5>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">CSS</h5>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">Bootstrap</h5>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">JavaScript</h5>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">React</h5>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 75%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">Java</h5>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="skill-card">
+                    <div class="d-flex justify-content-between mb-2">
+                        <h5 class="skill-title">SQL</h5>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Projects Section -->
+<section id="projects" class="projects-section py-5 bg-dark " >
+
+    <div class="container">
+
+        <h2 class="text-center mb-3" style="color: #8a2be2;">
+            My <span>Projects</span>
+        </h2>
+
+        <p class="text-center mb-5" style="color: #f7f7f7;">
+            Here are some of the projects I have developed during my studies
+            and personal practice.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Project 1 -->
+            <div class="col-md-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="pic.jpg" class="card-img-top" alt="Clinic Website">
+
+                    <div class="card-body">
+
+                        <h4>Beirut Clinic Website</h4>
+
+                        <p>
+                            A responsive medical website built using HTML,
+                            CSS, Bootstrap, and JavaScript.
+                        </p>
+
+                       
+     <a href="https://72510043-eng.github.io/beirut-clinic/" target="_blank" class="btn btn-primary">
+    View 
+       </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-md-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="pic2.png" class="card-img-top" alt="Book Explorer">
+
+                    <div class="card-body">
+
+                        <h4>Smart Gate </h4>
+
+                        <p>
+                          An intelligent automation solution designed for secure and seamless access control. By integrating IoT sensors with real-time monitoring, this system bridges 
+                           hardware and software to create a modern, efficient, and user-friendly entry experience."
+                        </p>
+
+                       
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-md-4">
+
+                <div class="card project-card h-100">
+
+                    <img src="pic1.png" class="card-img-top" alt="Student Management">
+
+                    <div class="card-body">
+
+                        <h4>Cofeshop Management System</h4>
+
+                        <p>
+                           A comprehensive management solution designed to streamline coffee shop operations. It simplifies order tracking, inventory management, and sales
+                            reporting, ensuring an efficient and seamless workflow for both staff and customers.
+                        </p>
+
+                      
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+<section id="contact" class="py-5 bg-dark" style="margin-bottom: 0 !important; padding-bottom: 0 !important;">
+    </section>
+    <div class="container">
+        <!-- الحاوية المخصصة لتوسيط المحتوى وإعطائه مساحة -->
+        <div class="contact-container-wrapper p-4 p-md-5">
+            
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-5" style="color: #8a2be2;">Contact Me</h2>
+                <!-- تم تصغير حجم الخط ليتناسب مع التصميم -->
+                <div class="blue-line mx-auto" style="background-color: #8a2be2; width: 60px; height: 3px; border-radius: 2px; margin-top: 10px;"></div>
+            </div>
+
+            <div class="row align-items-center">
+                <!-- جزء المعلومات -->
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="contact-box-colorful p-4 text-white" style="background: rgba(138, 43, 226, 0.1); border-radius: 15px; border: 1px solid #8a2be2;">
+                        <h4 class="mb-4">Let's connect!</h4>
+                        <p class="opacity-75">I'm currently available for freelance work and new projects.</p>
+                        <div class="mt-4">
+                            <p><strong>📧 Email:</strong> waed@example.com</p>
+                            <p><strong>📍 Location:</strong> Beirut, Lebanon</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جزء الفورم -->
+                <div class="col-lg-7">
+                    <div class="contact-box-form">
+                        <form>
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <!-- أضفنا required -->
+            <input type="text" class="form-control p-3" placeholder="Your Name" required>
+        </div>
+        <div class="col-md-6 mb-3">
+            <!-- أضفنا required -->
+            <input type="email" class="form-control p-3" placeholder="Your Email" required>
+        </div>
+    </div>
+    <!-- أضفنا required -->
+    <textarea class="form-control p-3 mb-3" rows="4" placeholder="Your Message" required></textarea>
+    
+    <!-- غيرنا type من reset إلى submit -->
+    <button type="submit" class="btn btn-gradient w-100 p-3">Send Message</button>
+</form>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<footer class="text-white py-5" style="background-color: #351e4a; border-top: 1px solid #333;">
+    <div class="container text-center">
+       
+
+        <p class="mb-2">© 2026 Waed. All rights reserved.</p>
+        
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
+
