@@ -1,6 +1,4 @@
-/* ==========================================================================
-   1. الهوية البصرية والمتغيرات العامة (Global & Variables)
-   ========================================================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
@@ -23,9 +21,7 @@
 
 
 
-/* ==========================================================================
-   2. شريط التنقل (Navbar)
-   ========================================================================== */
+
 .navbar-brand {
     font-size: 30px;
     font-weight: 700;
@@ -58,28 +54,26 @@
     color: var(--primary-blue) !important;
 }
 
-/* ==========================================================================
-   3. القسم الرئيسي (Hero Section)
-   ========================================================================== */
+
 #home {
     min-height: 100vh;
     
     display: flex;
     align-items: center;
     padding: 120px 0;
-    background: var(--bg-dark) !important; /* خلفية داكنة */
+    background: var(--bg-dark) !important; 
     overflow: hidden;
 }
 
 #home h1 {
     font-size: 65px;
     font-weight: 800;
-    color: white !important; /* لون أبيض للنص */
+    color: white !important; 
     animation: slideLeft 1s ease;
 }
 
 #home p {
-    color: #cccccc !important; /* رمادي فاتح للنص الطويل */
+    color: #cccccc !important; 
     font-size: 18px;
     line-height: 1.8;
     margin: 25px 0;
@@ -95,7 +89,7 @@
     color: var(--bg-dark) !important;
 }
 
-/* الأزرار داخل الهيرو */
+
 #home .btn {
     padding: 14px 34px;
     border-radius: 40px;
@@ -112,7 +106,6 @@
     transform: translateY(-8px);
 }
 
-/* تأثير الدائرة المضيئة للصورة الشخصية */
 .profile-circle-wrapper {
     width: 380px;
     height: 380px;
@@ -140,9 +133,7 @@
     transition: transform 0.3s ease;
 }
 
-/* ==========================================================================
-   4. قسم "عنا" والبطاقات (About Section)
-   ========================================================================== */
+
 .about-content-box {
     background: #ffffff;
     border-radius: 20px;
@@ -158,9 +149,8 @@
     box-shadow: 0 20px 40px rgba(138, 43, 226, 0.15);
 }
 
-/* ==========================================================================
-   5. قسم المشاريع (Projects Section)
-   ========================================================================== */
+
+   
 .projects-section {
     background: white;
     padding: 80px 0;
@@ -212,9 +202,7 @@
     color: var(--text-muted);
 }
 
-/* ==========================================================================
-   6. قسم الاتصال (Contact Section)
-   ========================================================================== */
+
 #contact {
     background: #fdfdfd;
     padding: 100px 0;
@@ -225,7 +213,7 @@
     font-weight: 700;
 }
 
-/* الكارت الملون الجانبي (معلومات الاتصال) */
+
 .contact-box-colorful {
     background: var(--gradient-primary);
     border-radius: 25px;
@@ -240,7 +228,7 @@
     color: white !important;
 }
 
-/* كارت الفورم الأبيض */
+
 .contact-box-form {
     background: #ffffff;
     border-radius: 25px;
@@ -249,7 +237,6 @@
     border: 1px solid rgba(0,0,0,0.05);
 }
 
-/* حقول الإدخال */
 .form-control {
     background: #f8f9fa !important;
     border: 1px solid #dee2e6 !important;
@@ -265,7 +252,7 @@
     outline: none;
 }
 
-/* زر الإرسال */
+
 .btn-gradient {
     background: var(--gradient-primary) !important;
     color: white !important;
@@ -281,9 +268,7 @@
     box-shadow: 0 10px 20px rgba(79, 140, 255, 0.4);
 }
 
-/* ==========================================================================
-   7. العناصر المشتركة (Common Section Titles)
-   ========================================================================== */
+
 section h2 {
     position: relative;
     display: inline-block;
@@ -309,9 +294,7 @@ section h2::after {
     margin-top: 10px;
 }
 
-/* ==========================================================================
-   8. تأثيرات الحركة (Animations)
-   ========================================================================== */
+
 section {
     animation: fadeUp 1s ease-in-out;
 }
@@ -347,9 +330,7 @@ section {
     }
 }
 
-/* ==========================================================================
-   9. التجاوب مع الشاشات (Responsive Design)
-   ========================================================================== */
+
 @media(max-width: 768px) {
     .display-4, #home h1 {
         font-size: 40px;
@@ -382,7 +363,7 @@ section {
 body { background-color: #0b1020 !important;
 padding-top: 3%; }
 
-/* الدائرة المتوهجة */
+
 .profile-circle-wrapper {
     width: 350px; height: 350px;
     border-radius: 50%;
@@ -398,7 +379,7 @@ padding-top: 3%; }
     object-fit: cover;
 }
 
-/* صناديق الإحصائيات */
+
 .stat-box {
     background: #151a2e;
     padding: 20px;
@@ -407,34 +388,34 @@ padding-top: 3%; }
     border: 1px solid #2d3448;
 }
 
-/* الموجة الفاصلة */
+
 .wave-divider {
     height: 100px;
     background: white;
     border-radius: 100% 100% 0 0;
     margin-top: -50px;
 }.stats-card {
-  background-color: #1a1a2e; /* لون داكن قليلاً عن الخلفية الأساسية */
+  background-color: #1a1a2e; 
   border: 1px solid #333;
   border-radius: 15px;
   transition: transform 0.3s ease;
 }
 
 .stats-card:hover {
-  transform: translateY(-10px); /* حركة خفيفة عند الماوس */
+  transform: translateY(-10px); 
   border-color: #7b2cbf;
 }
-/* حاوية الأيقونات */
+
 .social-container {
     background: rgba(255, 255, 255, 0.03);
     padding: 15px 30px;
     border-radius: 50px;
-    backdrop-filter: blur(10px); /* تأثير الزجاج */
+    backdrop-filter: blur(10px); 
     border: 1px solid rgba(255, 255, 255, 0.1);
     display: inline-flex;
 }
 
-/* الأيقونات نفسها */
+
 .social-link {
     color: #fff;
     font-size: 1.5rem;
@@ -442,9 +423,9 @@ padding-top: 3%; }
     text-decoration: none;
 }
 
-/* تأثير الإضاءة عند التحويم (Hover) */
+
 .social-link:hover {
-    color: #4f8cff; /* لون أزرق جذاب */
+    color: #4f8cff; 
     transform: translateY(-5px) scale(1.2);
     filter: drop-shadow(0 0 8px #4f8cff);
 }.custom-connect-title {
@@ -473,16 +454,16 @@ padding-top: 3%; }
         .clinic-style-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 20px rgba(13, 110, 253, 0.2);
-        }/* Better input styling */
+        }
 input, textarea {
-    background: #2a2a2a; /* Darker background */
+    background: #2a2a2a; 
     color: #ffffff;
     border: 1px solid #444;
     border-radius: 8px;
     padding: 12px;
 }
 
-/* Glassmorphism effect for the card */
+
 .contact-container {
     background: rgba(255, 255, 255, 0.05);
     backdrop-filter: blur(10px);
@@ -491,14 +472,14 @@ input, textarea {
 }
 @media (max-width: 991px) {
     .hero-section {
-        min-height: auto !important; /* لكي لا تأخذ مساحة كبيرة جداً على الهاتف */
+        min-height: auto !important; 
         padding-top: 80px;
         padding-bottom: 30px;}
     }footer {
     margin-top: auto; 
     width: 100%;
     margin-bottom:0%;
-}/* اجعل الجسم (body) يملأ الشاشة ويكون Flex */
+}
 body {
     display: flex;
     flex-direction: column;
@@ -506,15 +487,15 @@ body {
     margin: 0;
 }
 
-/* اجعل الـ main يأخذ كل المساحة المتاحة ويدفع الفوتر للأسفل */
+
 main {
     flex: 1;
 }
 
-/* احذف min-vh-100 من الـ header في الـ HTML إذا كنت لا تزال تعاني من الطول الزائد */footer {
-    padding-top: 20px !important;    /* تقليل المسافة من فوق */
-    padding-bottom: 20px !important; /* تقليل المسافة من تحت */
-    margin-top: 0 !important;        /* إلغاء أي هامش علوي */
+footer {
+    padding-top: 20px !important; 
+    padding-bottom: 20px !important; 
+    margin-top: 0 !important;        
     background-color: #351e4a !important; 
     flex-shrink: 0;
 }
